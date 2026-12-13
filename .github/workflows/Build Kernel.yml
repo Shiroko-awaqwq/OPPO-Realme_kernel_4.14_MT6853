@@ -146,7 +146,7 @@ jobs:
           fi
         else
           echo "KSU_LOG: Setup RKSU (rsuntk)"
-          curl -LSs "https://raw.githubusercontent.com/rsuntk/KernelSU/main/kernel/setup.sh" | bash -s main
+          curl -LSs "https://raw.githubusercontent.com/rsuntk/KernelSU/master/kernel/setup.sh" | bash -s master
         fi
 
     - name: Setup NoMount
